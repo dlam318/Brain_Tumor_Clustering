@@ -1,9 +1,10 @@
 # MRI Segmentation Based on Kaggle Brain Tumor Scans: Using K-Mean Clustering and
 Filters
 Using machine learning models(K-means, K-means++, and encoder + K-means++) to cluster tumors
+
 Dylan Lam and Madison Humeston
-University of California, Riverside
 dlam079@ucr.edu and mhume004@ucr.edu
+University of California, Riverside
 
 Motivation: MRI Segmentation processes MRIs into distinct regions to increase automation and
 efficiency of slice by slice tracing. With an algorithm specializing in segmentation it can
