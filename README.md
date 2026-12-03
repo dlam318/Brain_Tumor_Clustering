@@ -1,16 +1,16 @@
-# Brain_Tumor_Clustering
+# MRI Segmentation Based on Kaggle Brain Tumor Scans: Using K-Mean Clustering and
+Filters
 Using machine learning models(K-means, K-means++, and encoder + K-means++) to cluster tumors
 Dylan Lam and Madison Humeston
 University of California, Riverside
 dlam079@ucr.edu and mhume004@ucr.edu
 
-Title: MRI Segmentation Based on Kaggle Brain Tumor Scans: Using K-Mean Clustering and
-Filters
 Motivation: MRI Segmentation processes MRIs into distinct regions to increase automation and
 efficiency of slice by slice tracing. With an algorithm specializing in segmentation it can
 accurately diagnose diseases and can quantify the volume of the component accurately. This
 data can in turn help doctors make diagnostics and plan for treatment.
-What You Hope to Do: This project falls under the unsupervised clustering category. We will
+
+What We Hope to Do: This project falls under the unsupervised clustering category. We will
 use Kaggle’s brain tumor scans to train an algorithm to segment MRI scans into healthy tissues
 and tumors. By applying k-mean clustering and filters, we aim to train the algorithm to accurately
 identify regions of the brain and classify them. The analysis will include the k-mean elbow curve
@@ -28,7 +28,8 @@ Transfer Learning Model Integrated Within Deep Learning Frameworks” research f
 Scans Using State-of-the-Art Deep Learning Models” from IEEE 6 deals with using machine
 learning to identify tumors in MRI scans. The potential of machine learning in detecting
 tumors in MRI’s scans is great.
-2. Rationale: The Kaggle Brain Tumor MRI dataset is very well suited for our objectives.
+
+Rationale: The Kaggle Brain Tumor MRI dataset is very well suited for our objectives.
 It covers the top three most common tumor types, glioma, meningioma, and pituitary. It
 also contains scans without tumors, so we can test whether clusters distinguish healthy from
 abnormal tissue. Additionally the images are in 2D grayscale-style JPEGs, this keeps the
